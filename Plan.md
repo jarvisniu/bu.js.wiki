@@ -1,7 +1,6 @@
 Line:
 - set(x1, y1, x2, y2)
 - setPoint12(x1, y1)
-- weight
 
 Object2D:
 - shape
