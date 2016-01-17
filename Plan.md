@@ -1,16 +1,6 @@
-add Bitmap
-add Path
-add ParticleSystem
-Line:
-- set(x1, y1, x2, y2)
-- setPoint12(x1, y1)
-
-Object2D:
-- shape
-
-Rect:
-- center
-- cornerPoint
+- add Bitmap
+- add Path
+- add ParticleSystem
 
 Renderer:
 - add Layer
