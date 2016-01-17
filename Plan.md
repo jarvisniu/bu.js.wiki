@@ -1,6 +1,16 @@
+# Plan
+
 - add Bitmap
 - add Path
 - add ParticleSystem
+- add Gradient
+```javascript
+var myGradient = ctx.createLinearGradient(0, 0, 0, 160);
+myGradient.addColorStop(0, "#BABABA");
+myGradient.addColorStop(1, "#636363");
+ctx.fillStyle = myGradient;
+ctx.fillRect(10, 10, 200, 100);
+```
 
 Renderer:
 - add Layer
