@@ -20,3 +20,9 @@ Group: 用它实现层级结构
 - Children
 
 Replace lable of Point to PointText
+
+用插件（观察者模式）的方式改写如下：
+- AABB 包围盒
+- Center Point 中点、重点、垂点等
+- Vertex Label 顶点标签
+这样就可以在需要的时候加入这些附加组件，而不用在不需要的时候去强制计算其值。
