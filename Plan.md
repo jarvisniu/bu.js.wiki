@@ -1,9 +1,14 @@
 # Plan
 
-- add Bitmap
+## Feature
 - add Path
-- add ParticleSystem
+- add Particle System
 - add Gradient
+- add Sprite
+- add Bitmap Font
+- SVG and WebGL renderer
+- Multi Touch
+
 ```javascript
 var myGradient = ctx.createLinearGradient(0, 0, 0, 160);
 myGradient.addColorStop(0, "#BABABA");
@@ -15,9 +20,6 @@ ctx.fillRect(10, 10, 200, 100);
 Renderer:
 - add Layer
 - switchLayer(index)
-
-Group: 用它实现层级结构
-- Children
 
 Replace lable of Point to PointText
 
