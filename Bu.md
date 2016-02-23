@@ -1,6 +1,3 @@
-Bu
-==
-
 `Bu` is the namespace of this library. It contains:
 - [Constants](#constants)
 - [Utility Functions](#utility-functions)
