@@ -2,9 +2,9 @@ Bu
 ==
 
 `Bu` is the namespace of this library. It contains:
-- [Constants](#Constants)
-- [Utility Functions](#Utility Functions)
-- [Polyfills](#Polyfills)
+- [Constants](#constants)
+- [Utility Functions](#utility-Functions)
+- [Polyfills](#polyfills)
 
 ### Constants
 
