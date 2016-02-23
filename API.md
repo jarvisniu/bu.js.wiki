@@ -1,5 +1,5 @@
 ### Namespace
-[Bu](../Bu)
+[Bu](Bu)
 
 ### Core
 Renderer - Event - MicroJQuery - Object2D - Size - Bounds - Colorful
