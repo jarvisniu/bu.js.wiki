@@ -3,7 +3,7 @@ Bu
 
 `Bu` is the namespace of this library. It contains:
 - [Constants](#constants)
-- [Utility Functions](#utility-Functions)
+- [Utility Functions](#utility-functions)
 - [Polyfills](#polyfills)
 
 ### Constants
