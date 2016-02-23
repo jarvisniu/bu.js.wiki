@@ -1,2 +1,3 @@
-[**Home**](../)
-[**Demos**](http://jarvisniu.com/Bu.js/) - [[**Guides**]] - [[**API**]]
+#### [Home](./)
+
+[**Demos**](http://jarvisniu.com/Bu.js/) - **[[Guides]]** - **[[API]]**
