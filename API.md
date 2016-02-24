@@ -4,7 +4,11 @@
 
 #### Core
 
-- [[Renderer]] - [[Event]] - [[MicroJQuery]] - [[Object2D]] - [[Size]] - [[Bounds]] - [[Colorful]]
+- [[Renderer]] - [[Event]] - [[MicroJQuery]] - [[Object2D]] - [[Colorful]]
+
+#### Math
+
+- [[Vector]] - [[Size]] - [[Bounds]]
 
 #### Shapes
 
