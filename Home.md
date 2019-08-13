@@ -1,4 +1,4 @@
-Welcome to the Geom2D wiki!
+Welcome to the bu.js wiki!
 
 ### Links
 - [Examples](https://unpkg.com/bu.js/index.html)
