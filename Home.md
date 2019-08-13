@@ -1,6 +1,6 @@
 Welcome to the Geom2D wiki!
 
 ### Links
-- [Demos](http://jarvisniu.com/Bu.js/)
+- [Examples](https://unpkg.com/bu.js/index.html)
 - [[Guides]]
 - [[API]]
