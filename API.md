@@ -1,51 +1,32 @@
-#### Namespace
 
-- [[Bu]]
+### Core
 
-#### Core
+- [[Bu]] - [[Renderer]] - [[Scene]] - [[Camera]] - [[Audio]]
 
-- [[Renderer]] - [[Event]] - [[MicroJQuery]] - [[Object2D]] - [[Colorful]]
+### Base
 
-#### Math
+- [[Event]] - [[Object2D]] - [[Styled]]
 
-- [[Vector]] - [[Size]] - [[Bounds]]
+### Math
 
-#### Shapes
+- [[Vector]] - [[Size]] - [[Bounds]] - [[Color]]
 
-- [[Point]] - [[Line]] - [[Circle]] - [[Triangle]] - [[Rectangle]] - [[Fan]] - [[Bow]] - [[Polygon]] - [[Polyline]] - [[Spline]]
+### Shapes
 
-#### Drawable
+- [[Point]] - [[Line]] - [[Circle]] - [[Ellipse]] - [[Triangle]] - [[Rectangle]] - [[Fan]] - [[Bow]] - [[Polygon]] - [[Polyline]] - [[Spline]]
+
+### Drawable
 
 - [[PointText]] - [[Image]]
 
-#### Animation
+### Animation
 
-- [[Animation]] - [[AnimationRunner]]
+- [[Animation]] - [[AnimationRunner]] - [[AnimationTask]]
 
-#### Extra
-- [[RandomShapeGenerator]]
+### Input
 
-#### Full List
-- [[Bu]]
-- Bu.[[Animation]]
-- Bu.[[AnimationRunner]]
-- Bu.[[Bounds]]
-- Bu.[[Bow]]
-- Bu.[[Circle]]
-- Bu.[[Colorful]]
-- Bu.[[Event]]
-- Bu.[[Fan]]
-- Bu.[[Image]]
-- Bu.[[Line]]
-- Bu.[[Object2D]]
-- Bu.[[Point]]
-- Bu.[[PointText]]
-- Bu.[[Polygon]]
-- Bu.[[Polyline]]
-- Bu.[[RandomShapeGenerator]]
-- Bu.[[Rectangle]]
-- Bu.[[Renderer]]
-- Bu.[[Size]]
-- Bu.[[Spline]]
-- Bu.[[Triangle]]
-- Bu.[[Vector]]
+- [[InputManager]] - [[MouseControl]]
+
+### Extra
+
+- [[DashFlowManager]] - [[SpriteSheet]] - [[RandomShapeGenerator]] - [[geometryAlgorithm]]
